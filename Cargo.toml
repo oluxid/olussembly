@@ -1,0 +1,16 @@
+[package]
+name = "olussembly"
+version = "0.0.1"
+edition = "2024"
+description = "The OLUSSEMBLY language toolchain"
+license = "MIT"
+
+[lib]
+name = "olussembly"
+path = "src/lib.rs"
+
+[[bin]]
+name = "olu"
+path = "src/main.rs"
+
+[dependencies]
