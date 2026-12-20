@@ -38,6 +38,7 @@ impl fmt::Display for ParseError {
 
 impl std::error::Error for ParseError {}
 
+#[derive(Clone, Copy)]
 enum Block {
     Function(usize),
     Main,
