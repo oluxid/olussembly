@@ -200,7 +200,7 @@ mod tests {
     #[test]
     fn lexes_identifiers_numbers_and_punctuation() {
         let tokens = lex("MOV RAX, [RBX + 8]").unwrap();
-        assert_eq!(tokens.len(), 7);
+        assert_eq!(tokens.len(), 8);
         assert_eq!(tokens[0].kind, TokenKind::Identifier("MOV".into()));
         assert_eq!(tokens[1].kind, TokenKind::Identifier("RAX".into()));
         assert_eq!(tokens[2].kind, TokenKind::Comma);
@@ -208,6 +208,7 @@ mod tests {
         assert_eq!(tokens[4].kind, TokenKind::Identifier("RBX".into()));
         assert_eq!(tokens[5].kind, TokenKind::Plus);
         assert_eq!(tokens[6].kind, TokenKind::Number("8".into()));
+        assert_eq!(tokens[7].kind, TokenKind::RightBracket);
     }
 
     #[test]
